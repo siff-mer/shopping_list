@@ -7,7 +7,10 @@
       event.preventDefault();
 
       const itemText= myInput.value;
-      myInput.value=""; 
+     if (itemText.trim() === "") {
+    myInput.focus();
+    return;
+   }  myInput.value="";
     
     const listItem=document.createElement("li");
     const listText=document.createElement("span");
