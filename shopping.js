@@ -9,7 +9,7 @@
       const itemText= myInput.value;
       myInput.value=""; 
     
-    const listItem=document.crearteElement("li");
+    const listItem=document.createElement("li");
     const listText=document.createElement("span");
     const deleteButton=document.createElement("button");
     
@@ -21,10 +21,10 @@ deleteButton.textContent="Delete";
 
 myul.appendChild(listItem);
 
-deleteButton.addEventListener("click" ,function() { listItem.remove()}); 
+deleteButton.addEventListener("click" ,function() { listItem.remove(); 
 
 myInput.focus();
-    }
+    });
 myButton.addEventListener("click" ,addItem); 
 
       
