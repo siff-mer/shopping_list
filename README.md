@@ -16,15 +16,15 @@ Dynamic creation and removal of HTML elements.
 
 language i used 
 
-HTML5
+HTML
 
-CSS3
+CSS
 
 JavaScript
 
 Git & GitHub
 
-📁 Project Structure
+ Project Structure
 
 shopping_list/
 ├── index.html
