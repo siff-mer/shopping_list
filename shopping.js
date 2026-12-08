@@ -1,4 +1,4 @@
-const myInput = document.querySelector("#item");
+     const myInput = document.querySelector("#item");
      const myButton = document.querySelector("button");
      const myul= document.querySelector("ul"); 
 
@@ -17,7 +17,14 @@ const myInput = document.querySelector("#item");
     listItem.appendChild(deleteButton); 
 
 listText.textContent=itemText;
+deleteButton.textContent="Delete";
 
 myul.appendChild(listItem);
 
+deleteButton.addEventListener("click" ,function() { listItem.remove()}); 
+
+myInput.focus();
     }
+myButton.addEventListener("click" ,addItem); 
+
+      
