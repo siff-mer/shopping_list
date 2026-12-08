@@ -1,5 +1,5 @@
      const myInput = document.querySelector("#item");
-     const myButton = document.querySelector("button");
+     const myForm = document.querySelector("form");
      const myul= document.querySelector("ul"); 
 
 
@@ -24,7 +24,7 @@ myul.appendChild(listItem);
 deleteButton.addEventListener("click" ,function() { listItem.remove(); 
 
 myInput.focus();
-    });
-myButton.addEventListener("click" ,addItem); 
+    }); }
+myForm.addEventListener("submit", addItem); 
 
       
