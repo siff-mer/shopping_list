@@ -26,9 +26,9 @@ Git & GitHub
 
  Project Structure
 
-shopping_list/
-├── index.html
-├── shopping-list.html
-├── shopping.js
-├── style.css
-└── README.md
+shopping_list:
+README.md
+index.html
+shopping-list.html
+shopping.js
+style.css
